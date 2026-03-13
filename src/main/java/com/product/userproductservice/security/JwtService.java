@@ -10,7 +10,7 @@ import java.util.Date;
 @Service
 public class JwtService {
 
-    private static final String SECRET_KEY = Foo.valueOf("mysecretkeymysecretkeymysecretkey");
+    private static final String SECRET_KEY = "mysecretkeymysecretkeymysecretkeymysecretkeymysecretkeymysecretkey";
 
     public String generateToken(String email){
 
